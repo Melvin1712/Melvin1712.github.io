@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Melvin Barrera | Ingeniero Industrial & Power Platform Developer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f6f2ec;
+      color: #1c1917;
+      background-image: 
+        linear-gradient(to right, rgba(28, 25, 23, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(28, 25, 23, 0.03) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+    .font-serif-italic {
+      font-family: 'Instrument Serif', serif;
+      font-style: italic;
+      font-weight: 400;
+    }
+  </style>
+</head>
+<body class="antialiased">
+
+  <!-- Navbar -->
+  <nav class="sticky top-0 z-50 bg-[#f6f2ec]/85 backdrop-blur-md border-b border-stone-200/70">
+    <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#" class="font-semibold text-sm tracking-tight text-stone-900">Melvin Barrera</a>
+      <div class="hidden sm:flex items-center gap-6 text-xs text-stone-600 font-medium">
+        <a href="#experiencia" class="hover:text-stone-900 transition">Experiencia</a>
+        <a href="#habilidades" class="hover:text-stone-900 transition">Habilidades</a>
+        <a href="#proyectos" class="hover:text-stone-900 transition">Proyectos</a>
+        <a href="#formacion" class="hover:text-stone-900 transition">Formación</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="max-w-5xl mx-auto px-6 py-20 md:py-28">
+    <div class="grid md:grid-cols-12 gap-12 items-center">
+      <div class="md:col-span-7 space-y-6">
+        <div class="text-xs text-stone-500 space-y-1">
+          <p class="font-medium text-stone-700">Melvin Barrera</p>
+          <p class="flex items-center gap-2">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>
+            Disponible para trabajo remoto · Santa Ana, El Salvador (UTC-6)
+          </p>
+        </div>
+
+        <h1 class="text-4xl md:text-5xl font-semibold tracking-tight leading-[1.1] text-stone-900">
+          Ingeniero Industrial & <span class="font-serif-italic text-stone-600 text-5xl md:text-6xl">Power Platform</span> Developer
+        </h1>
+
+        <p class="text-sm md:text-base text-stone-600 leading-relaxed max-w-xl">
+          Desarrollador Power Platform con más de 2 años de experiencia construyendo aplicaciones escalables en Power Apps, flujos de trabajo en Power Automate e integraciones para clientes internacionales. Combino rigor técnico en Ingeniería Industrial con visión de negocio para automatizar procesos, reducir el trabajo manual y entregar soluciones de alto impacto.
+        </p>
+
+        <div class="flex flex-wrap gap-2 pt-1">
+          <span class="px-3 py-1 rounded-full border border-stone-300 bg-white/60 text-xs text-stone-700">Power Apps</span>
+          <span class="px-3 py-1 rounded-full border border-stone-300 bg-white/60 text-xs text-stone-700">Power Automate</span>
+          <span class="px-3 py-1 rounded-full border border-stone-300 bg-white/60 text-xs text-stone-700">Dataverse</span>
+          <span class="px-3 py-1 rounded-full border border-stone-300 bg-white/60 text-xs text-stone-700">SQL Server</span>
+          <span class="px-3 py-1 rounded-full border border-stone-300 bg-white/60 text-xs text-stone-700">SharePoint Online</span>
+          <span class="px-3 py-1 rounded-full border border-stone-300 bg-white/60 text-xs text-stone-700">Python & C#</span>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3 pt-2">
+          <a href="#proyectos" class="px-5 py-2.5 rounded-full bg-stone-900 text-white text-xs font-medium hover:bg-stone-800 transition">
+            Ver proyectos →
+          </a>
+          <a href="Melvin%20Barrera%20CV%20Es%202026.pdf" download class="px-5 py-2.5 rounded-full border border-stone-300 bg-white/70 text-stone-800 text-xs font-medium hover:bg-white transition">
+            ↓ Descargar CV
+          </a>
+          <a href="MelvinBarreraCVEs2026.pdf" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 text-stone-600 text-xs font-medium hover:text-stone-900 transition">
+            LinkedIn ↗
+          </a>
+          <a href="mailto:barrera.melvin17@gmail.com" class="px-4 py-2.5 text-stone-600 text-xs font-medium hover:text-stone-900 transition">
+            Email
+          </a>
+        </div>
+      </div>
+
+      <!-- Foto limpia sin cuadro flotante -->
+      <div class="md:col-span-5 flex justify-center md:justify-end">
+        <div class="relative w-64 h-80 sm:w-72 sm:h-96">
+          <div class="absolute inset-0 translate-x-3 translate-y-3 rounded-2xl border border-stone-300"></div>
+          <img 
+            src="MelvinBarreraFotoDePerfil.jpg" 
+            alt="Foto de perfil de Melvin Barrera" 
+            class="relative w-full h-full object-cover rounded-2xl bg-stone-200 border border-stone-200/80 shadow-sm"
+          />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 01 · Experiencia -->
+  <section id="experiencia" class="max-w-5xl mx-auto px-6 py-16">
+    <p class="text-xs font-mono text-stone-500 mb-2">01 · Experiencia</p>
+    <h2 class="text-3xl md:text-4xl font-semibold tracking-tight mb-10">
+      Soluciones reales en <span class="font-serif-italic text-stone-600">entornos empresariales</span>.
+    </h2>
+
+    <div class="bg-[#fbf9f5] border border-stone-200 rounded-2xl p-6 md:p-8 shadow-sm">
+      <div class="flex flex-col md:flex-row md:items-start justify-between gap-4 mb-6">
+        <div>
+          <p class="text-xs text-stone-500"><span class="font-semibold text-stone-800">POWER GI (PGI)</span> · Oct 2024 – Presente | Santa Ana, El Salvador</p>
+          <h3 class="text-xl font-semibold text-stone-900 mt-1">Power Platform Developer</h3>
+        </div>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="px-2.5 py-1 rounded-full border border-stone-200 bg-white text-[11px] text-stone-600">Power Apps</span>
+          <span class="px-2.5 py-1 rounded-full border border-stone-200 bg-white text-[11px] text-stone-600">Power Automate</span>
+          <span class="px-2.5 py-1 rounded-full border border-stone-200 bg-white text-[11px] text-stone-600">Dataverse</span>
+          <span class="px-2.5 py-1 rounded-full border border-stone-200 bg-white text-[11px] text-stone-600">SharePoint</span>
+          <span class="px-2.5 py-1 rounded-full border border-stone-200 bg-white text-[11px] text-stone-600">SQL Server</span>
+        </div>
+      </div>
+
+      <p class="text-sm text-stone-600 border-l-2 border-stone-300 pl-4 mb-8 max-w-2xl">
+        Implementación de soluciones de negocio con herramientas del ecosistema Microsoft 365 para clientes internacionales en diversas industrias en América y Europa.
+      </p>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="bg-[#f4f0e8]/70 border border-stone-200/80 rounded-xl p-4">
+          <p class="text-[11px] font-mono text-stone-400 mb-1">01</p>
+          <h4 class="text-xs font-semibold text-stone-900 mb-2">Aplicaciones</h4>
+          <ul class="text-xs text-stone-600 space-y-1.5 list-disc list-inside">
+            <li>Apps de negocio personalizadas en Power Apps.</li>
+            <li>Adaptadas a las necesidades operativas del cliente.</li>
+          </ul>
+        </div>
+        <div class="bg-[#f4f0e8]/70 border border-stone-200/80 rounded-xl p-4">
+          <p class="text-[11px] font-mono text-stone-400 mb-1">02</p>
+          <h4 class="text-xs font-semibold text-stone-900 mb-2">Automatización</h4>
+          <ul class="text-xs text-stone-600 space-y-1.5 list-disc list-inside">
+            <li>Flujos de trabajo en Power Automate.</li>
+            <li>Eliminación de tareas repetitivas y procesos manuales.</li>
+          </ul>
+        </div>
+        <div class="bg-[#f4f0e8]/70 border border-stone-200/80 rounded-xl p-4">
+          <p class="text-[11px] font-mono text-stone-400 mb-1">03</p>
+          <h4 class="text-xs font-semibold text-stone-900 mb-2">Datos</h4>
+          <ul class="text-xs text-stone-600 space-y-1.5 list-disc list-inside">
+            <li>Integración con SQL Server, Dataverse y SharePoint Online.</li>
+            <li>Estructuración de datos para Power Platform.</li>
+          </ul>
+        </div>
+        <div class="bg-[#f4f0e8]/70 border border-stone-200/80 rounded-xl p-4">
+          <p class="text-[11px] font-mono text-stone-400 mb-1">04</p>
+          <h4 class="text-xs font-semibold text-stone-900 mb-2">Procesos y ALM</h4>
+          <ul class="text-xs text-stone-600 space-y-1.5 list-disc list-inside">
+            <li>Mapeo de procesos y levantamiento de requerimientos.</li>
+            <li>Despliegue en Desarrollo, Pruebas y Producción (ALM).</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Experiencia previa -->
+    <div class="mt-10 border-t border-stone-200 pt-8 space-y-6">
+      <h3 class="text-sm font-semibold text-stone-900">Experiencia previa</h3>
+
+      <div class="grid md:grid-cols-12 gap-4 pb-6 border-b border-stone-200/70">
+        <div class="md:col-span-3 text-xs text-stone-500 space-y-0.5">
+          <p>Jul 2022 – Jul 2023</p>
+          <p class="font-semibold text-stone-800">Fruit of the Loom El Salvador</p>
+        </div>
+        <div class="md:col-span-9">
+          <h4 class="text-sm font-semibold text-stone-900">Ingeniero de Calidad</h4>
+          <ul class="text-xs text-stone-600 mt-2 space-y-1.5 list-disc list-inside leading-relaxed">
+            <li>Desarrollo del sistema de medición y control mediante dashboards y gráficas analíticas en Microsoft Power BI.</li>
+            <li>Diseño y ejecución de 9 programas de auditoría interna dentro de la planta.</li>
+            <li>Capacitación de personal en estándares de calidad, metodologías Lean y control estadístico.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-12 gap-4">
+        <div class="md:col-span-3 text-xs text-stone-500 space-y-0.5">
+          <p>Ago 2021 – Jul 2022</p>
+          <p class="font-semibold text-stone-800">Fruit of the Loom El Salvador</p>
+        </div>
+        <div class="md:col-span-9">
+          <h4 class="text-sm font-semibold text-stone-900">Ingeniero de Procesos (Producto)</h4>
+          <ul class="text-xs text-stone-600 mt-2 space-y-1.5 list-disc list-inside leading-relaxed">
+            <li>Diseño y optimización de procesos productivos enfocados en la reducción de costos operativos.</li>
+            <li>Participación en el programa de innovación junto con jefaturas y gerencias.</li>
+            <li>Seguimiento y auditoría de KPIs y capacitación en control estadístico de procesos (SPC) y Lean Manufacturing.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 · Habilidades -->
+  <section id="habilidades" class="max-w-5xl mx-auto px-6 py-16">
+    <p class="text-xs font-mono text-stone-500 mb-2">02 · Habilidades</p>
+    <h2 class="text-3xl md:text-4xl font-semibold tracking-tight mb-3">Stack técnico.</h2>
+    <p class="text-sm text-stone-600 mb-10 max-w-lg">
+      Organizado por lo que resuelve en un proyecto: construir, automatizar, analizar y optimizar procesos.
+    </p>
+
+    <div class="grid md:grid-cols-3 gap-5">
+      <!-- Tarjeta oscura principal -->
+      <div class="bg-[#1c1917] text-stone-100 rounded-2xl p-6 flex flex-col justify-between">
+        <div>
+          <span class="inline-block text-[10px] font-mono uppercase tracking-wider px-2.5 py-1 rounded-full bg-stone-800 text-stone-300 mb-4">Especialidad</span>
+          <h3 class="text-lg font-semibold mb-4">Power Platform</h3>
+          <ul class="divide-y divide-stone-800 text-sm text-stone-300">
+            <li class="py-2.5">Power Apps & Power Fx</li>
+            <li class="py-2.5">Power Automate</li>
+            <li class="py-2.5">Dataverse</li>
+            <li class="py-2.5">Power BI (básico)</li>
+            <li class="py-2.5">ALM & Despliegues</li>
+          </ul>
+        </div>
+        <p class="text-xs text-stone-400 mt-6">
+          Enfoque: soluciones escalables, limpias y orientadas al usuario final.
+        </p>
+      </div>
+
+      <div class="grid gap-5 md:col-span-2 sm:grid-cols-2">
+        <div class="bg-[#fbf9f5] border border-stone-200 rounded-2xl p-6">
+          <h4 class="text-sm font-semibold text-stone-900 mb-3">Microsoft 365 & Datos</h4>
+          <ul class="divide-y divide-stone-200/70 text-xs text-stone-600">
+            <li class="py-2">SharePoint Online</li>
+            <li class="py-2">SQL Server</li>
+            <li class="py-2">Office Scripts</li>
+            <li class="py-2">Ecosistema Microsoft 365</li>
+          </ul>
+        </div>
+
+        <div class="bg-[#fbf9f5] border border-stone-200 rounded-2xl p-6">
+          <h4 class="text-sm font-semibold text-stone-900 mb-3">Programación</h4>
+          <ul class="divide-y divide-stone-200/70 text-xs text-stone-600">
+            <li class="py-2">Python</li>
+            <li class="py-2">JavaScript / Node.js</li>
+            <li class="py-2">HTML & CSS</li>
+            <li class="py-2">C# (Windows Forms)</li>
+          </ul>
+        </div>
+
+        <div class="bg-[#fbf9f5] border border-stone-200 rounded-2xl p-6 sm:col-span-2">
+          <h4 class="text-sm font-semibold text-stone-900 mb-2">Procesos, Calidad e Idiomas</h4>
+          <p class="text-xs text-stone-600 leading-relaxed">
+            Manufactura Esbelta (Lean Manufacturing) · Control Estadístico de Procesos (SPC) · Seguimiento de KPIs · Auditoría interna · Mejora continua.<br/>
+            <span class="font-medium text-stone-800">Idiomas:</span> Español (Nativo) · Inglés (Avanzado).
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 · Proyectos -->
+  <section id="proyectos" class="max-w-5xl mx-auto px-6 py-16">
+    <p class="text-xs font-mono text-stone-500 mb-2">03 · Proyectos</p>
+    <h2 class="text-3xl md:text-4xl font-semibold tracking-tight mb-3">Proyectos destacados.</h2>
+    <p class="text-sm text-stone-600 mb-10 max-w-lg">
+      Qué problema aborda cada solución, cómo la construí y qué tecnologías utiliza.
+    </p>
+
+    <div class="space-y-8">
+      <!-- Proyecto 1 -->
+           <article class="bg-[#fbf9f5] border border-stone-200 rounded-2xl overflow-hidden grid md:grid-cols-12">
+        <div class="md:col-span-5 bg-[#ede8df] p-6 flex items-center justify-center">
+          <img
+            src="BotwhatsappNode.png"
+            alt="Captura del asistente virtual de WhatsApp en Node.js"
+            class="rounded-xl border border-stone-300 shadow-sm w-full h-auto object-cover"
+          />
+        </div>
+        </div>
+        <div class="md:col-span-7 p-6 md:p-8 flex flex-col justify-between space-y-4">
+          <div>
+            <div class="flex items-center gap-2 text-[11px] font-mono text-stone-500 mb-2">
+              <span class="px-2 py-0.5 rounded-full bg-stone-200/80 text-stone-700">● En desarrollo</span>
+              <span>Proyecto propio · Automatización</span>
+            </div>
+            <h3 class="text-xl font-semibold text-stone-900">Asistente Virtual de WhatsApp con IA</h3>
+            
+            <div class="mt-4 space-y-3 text-xs text-stone-600 leading-relaxed">
+              <div>
+                <p class="font-mono text-[10px] uppercase tracking-wider text-stone-400">Problema</p>
+                <p>Un negocio de comida y repostería necesitaba responder consultas frecuentes de menú, combos y precios sin depender de licencias pagas ni conectores externos.</p>
+              </div>
+              <div>
+                <p class="font-mono text-[10px] uppercase tracking-wider text-stone-400">Solución</p>
+                <p>Bot desarrollado en Node.js con arquitectura de costo cero que lee un catálogo estructurado en JSON y utiliza la API de Gemini para responder de forma directa y transparente.</p>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-1.5 mt-4">
+              <span class="px-2.5 py-0.5 rounded-full border border-stone-200 bg-white text-[11px] text-stone-600">Node.js</span>
+              <span class="px-2.5 py-0.5 rounded-full border border-stone-200 bg-white text-[11px] text-stone-600">Gemini API</span>
+              <span class="px-2.5 py-0.5 rounded-full border border-stone-200 bg-white text-[11px] text-stone-600">JSON</span>
+              <span class="px-2.5 py-0.5 rounded-full border border-stone-200 bg-white text-[11px] text-stone-600">Webhooks</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Proyecto 2 -->
+      <article class="bg-[#fbf9f5] border border-stone-200 rounded-2xl overflow-hidden grid md:grid-cols-12">
+        <div class="md:col-span-5 bg-[#ede8df] p-6 flex items-center justify-center">
+          <div class="text-center p-6 border border-dashed border-stone-400 rounded-xl text-stone-500 text-xs">
+            Aquí puedes colocar una captura de tu sistema en C#
+          </div>
+        </div>
+        <div class="md:col-span-7 p-6 md:p-8 flex flex-col justify-between space-y-4">
+          <div>
+            <div class="flex items-center gap-2 text-[11px] font-mono text-stone-500 mb-2">
+              <span class="px-2 py-0.5 rounded-full bg-stone-200/80 text-stone-700">● Completado</span>
+              <span>Académico · App de escritorio</span>
+            </div>
+            <h3 class="text-xl font-semibold text-stone-900">Sistema de Gestión en Capas (C# & SQL)</h3>
+            
+            <div class="mt-4 space-y-3 text-xs text-stone-600 leading-relaxed">
+              <div>
+                <p class="font-mono text-[10px] uppercase tracking-wider text-stone-400">Problema</p>
+                <p>Control centralizado de usuarios, clientes, vehículos y citas mediante una interfaz rápida y estructurada para operaciones locales.</p>
+              </div>
+              <div>
+                <p class="font-mono text-[10px] uppercase tracking-wider text-stone-400">Solución</p>
+                <p>Aplicación de escritorio en Windows Forms estructurada en capas (Modelo, Controlador, DAO y Conexión), con autenticación y consultas optimizadas en SQL Server.</p>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-1.5 mt-4">
+              <span class="px-2.5 py-0.5 rounded-full border border-stone-200 bg-white text-[11px] text-stone-600">C#</span>
+              <span class="px-2.5 py-0.5 rounded-full border border-stone-200 bg-white text-[11px] text-stone-600">Windows Forms</span>
+              <span class="px-2.5 py-0.5 rounded-full border border-stone-200 bg-white text-[11px] text-stone-600">SQL Server</span>
+              <span class="px-2.5 py-0.5 rounded-full border border-stone-200 bg-white text-[11px] text-stone-600">Arquitectura en capas</span>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 04 · Formación y Certificaciones -->
+  <section id="formacion" class="max-w-5xl mx-auto px-6 py-16 pb-24">
+    <p class="text-xs font-mono text-stone-500 mb-2">04 · Formación</p>
+    <h2 class="text-3xl md:text-4xl font-semibold tracking-tight mb-10">
+      Educación y <span class="font-serif-italic text-stone-600">certificaciones</span>.
+    </h2>
+
+    <div class="grid md:grid-cols-2 gap-6">
+      <!-- Educación -->
+      <div class="bg-[#fbf9f5] border border-stone-200 rounded-2xl p-6 space-y-5">
+        <h3 class="text-sm font-semibold text-stone-900">Educación Académica</h3>
+        <div class="space-y-4">
+          <div class="border-l-2 border-stone-300 pl-4">
+            <p class="text-xs font-semibold text-stone-900">Técnico en Desarrollo de Software</p>
+            <p class="text-xs text-stone-600">ITCA-FEPADE, Santa Tecla · Esperado 2027</p>
+          </div>
+          <div class="border-l-2 border-stone-300 pl-4">
+            <p class="text-xs font-semibold text-stone-900">Ingeniería Industrial</p>
+            <p class="text-xs text-stone-600">Universidad Católica de El Salvador (UNICAES), Santa Ana</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certificaciones y Cursos -->
+      <div class="bg-[#fbf9f5] border border-stone-200 rounded-2xl p-6">
+        <h3 class="text-sm font-semibold text-stone-900 mb-4">Certificaciones y Cursos</h3>
+        <ul class="divide-y divide-stone-200/80 text-xs">
+          <li class="py-2.5 flex items-center justify-between gap-2">
+            <span class="text-stone-700 font-medium">Power Platform de Microsoft 101</span>
+            <a href="https://www.udemy.com/course/power-platform-de-microsoft/?couponCode=MT261005G1" target="_blank" rel="noopener noreferrer" class="text-stone-500 hover:text-stone-900 shrink-0 underline">Ver curso ↗</a>
+          </li>
+          <li class="py-2.5 flex items-center justify-between gap-2">
+            <span class="text-stone-700 font-medium">SQL desde cero</span>
+            <a href="https://www.udemy.com/course/curso-completo-de-sql-jairo-galeas/" target="_blank" rel="noopener noreferrer" class="text-stone-500 hover:text-stone-900 shrink-0 underline">Ver curso ↗</a>
+          </li>
+          <li class="py-2.5 flex items-center justify-between gap-2">
+            <span class="text-stone-700 font-medium">Mastering Microsoft Power Apps 2026: From Zero to Hero</span>
+            <a href="https://www.udemy.com/course/mastering-microsoft-power-apps/?couponCode=KEEPLEARNING" target="_blank" rel="noopener noreferrer" class="text-stone-500 hover:text-stone-900 shrink-0 underline">Ver curso ↗</a>
+          </li>
+          <li class="py-2.5 flex items-center justify-between gap-2">
+            <span class="text-stone-700 font-medium">Power Apps en español | Curso completo desde cero</span>
+            <a href="https://www.udemy.com/course/power-apps-espanol/?couponCode=KEEPLEARNING" target="_blank" rel="noopener noreferrer" class="text-stone-500 hover:text-stone-900 shrink-0 underline">Ver curso ↗</a>
+          </li>
+          <li class="py-2.5 flex items-center justify-between gap-2">
+            <span class="text-stone-700 font-medium">Python for Everybody (Specialization)</span>
+            <a href="https://www.coursera.org/account/accomplishments/specialization/2EOF0OAN6Z8F?utm_source=link&utm_medium=certificate&utm_content=cert_image&utm_campaign=sharing_cta&utm_product=s12n" target="_blank" rel="noopener noreferrer" class="text-stone-500 hover:text-stone-900 shrink-0 underline">Ver certificado ↗</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-stone-200/80 py-8 text-center text-xs text-stone-500">
+    <p>© 2026 Melvin Barrera · Santa Ana, El Salvador · <a href="mailto:barrera.melvin17@gmail.com" class="hover:text-stone-900 underline">barrera.melvin17@gmail.com</a></p>
+  </footer>
+
+</body>
+</html>
